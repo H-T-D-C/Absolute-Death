@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+    modId="absolutedeath"
+    version="1.0.0"
+    displayName="Absolute Death"
+    description='''
+Removes hostile mobs completely — bypassing invincibility, totem, zombification,
+drops, XP, and death animations. Stronger than /kill.
+
+Commands:
+  /absolutedeath <targets>   - Obliterate specific entities
+  /absolutedeath radius <r>  - Obliterate all mobs within radius
+  /absolutedeath all         - Obliterate every mob in the world
+'''
+
+[[dependencies.absolutedeath]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.absolutedeath]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
